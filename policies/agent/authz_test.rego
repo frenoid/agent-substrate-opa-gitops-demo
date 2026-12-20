@@ -48,7 +48,7 @@ test_allow_trade_within_cap if {
 		"jsonrpc": "2.0",
 		"id": 2,
 		"method": "tools/call",
-		"params": {"name": "create_trade_draft", "arguments": {"symbol": "AAPL", "notional_usd": 25000}},
+		"params": {"name": "create_trade_draft", "arguments": {"symbol": "AAPL", "notional_usd": 5000}},
 	})
 	authz.allow with input as inp
 }

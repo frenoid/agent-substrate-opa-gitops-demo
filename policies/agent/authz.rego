@@ -4,7 +4,7 @@ import rego.v1
 
 # Edit this single constant, commit to Git, and run `make publish-policy`
 # to demonstrate live GitOps enforcement and Stale Snapshot Revocation.
-max_trade_usd := 50000
+max_trade_usd := 10000
 
 expected_atespace := "policy-demo"
 expected_audience := "https://agentgateway.policy-demo.svc.cluster.local"
