@@ -1,0 +1,12 @@
+rules:
+  - http:
+      hostnames: ["agentgateway.policy-demo.svc.cluster.local"]
+      ports:
+        numbers: [3000]
+      effects:
+        replaceHeaders:
+          - header: X-Actor-Token
+            prefix: "Bearer "
+            actorJwt:
+              audiences: ["https://agentgateway.policy-demo.svc.cluster.local"]
+              expirationSeconds: 900

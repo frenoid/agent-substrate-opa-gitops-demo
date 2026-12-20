@@ -1,0 +1,20 @@
+apiVersion: ate.dev/v1
+kind: WorkerPool
+metadata:
+  name: policy-workers
+  namespace: policy-demo
+  labels:
+    workload: trader-agent
+spec:
+  replicas: 2
+  workerImage: __WORKER_IMAGE__
+  sandboxClasses:
+    - name: gvisor
+  template:
+    resources:
+      limits:
+        cpu: "500m"
+        memory: 512Mi
+      requests:
+        cpu: "250m"
+        memory: 512Mi

@@ -1,0 +1,19 @@
+metadata:
+  atespace: policy-demo
+  name: trader-agent
+workerSelector:
+  matchLabels:
+    workload: trader-agent
+containers:
+  - name: agent
+    image: __AGENT_IMAGE__
+    wakeupProbe:
+      httpGet:
+        path: /healthz
+        port: 80
+resources:
+  limits:
+    cpuMillicores: 250
+    memoryBytes: 268435456
+snapshotConfig:
+  preferredFidelity: SNAPSHOT_FIDELITY_MEMORY
