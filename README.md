@@ -1,6 +1,6 @@
 # Agent Substrate + OPA GitOps Policy Plane Demo
 
-Companion showcase repository for **"Stop Writing Guardrails in System Prompts: A GitOps Policy Plane for AI Agents."**
+Companion showcase repository for Linkedin article: [Stop Writing Guardrails in System Prompts: A GitOps Policy Plane for AI Agents](https://www.linkedin.com/pulse/stop-writing-guardrails-system-prompts-gitops-policy-plane-norman-lim-ybitc/)
 
 This repository demonstrates how to enforce deterministic, out-of-band governance for autonomous AI agents running on **Agent Substrate** using **Open Policy Agent (OPA)**, **`agentgateway`**, and a local **GitOps policy delivery loop** on `kind`.
 
